@@ -53,6 +53,8 @@ android_app {
         "telephony_flags_core_java_lib",
     ],
 
+    defaults: ["SettingsLibDefaults"],
+
     srcs: [
         ":framework-telephony-common-shared-srcs",
         "src/**/*.java",
